@@ -1,0 +1,5 @@
+- [x] Fix imports in route.js: change '@/lib/mongodb' to './mongodb' and '@/models/User' to './User'
+- [x] Run npm run lint to check for errors
+- [x] Fix any lint errors found
+- [x] Fix caniuse-lite issue
+- [x] Run npm run dev to start the development server
